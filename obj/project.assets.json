@@ -530,19 +530,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\moble\\.nuget\\packages\\": {}
+    "C:\\Users\\tqkf1\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Project_Maver\\Project_Maver\\Project_Maver\\Project_Maver.csproj",
+      "projectUniqueName": "C:\\workspace\\maver\\Project_Maver.csproj",
       "projectName": "Project_Maver",
-      "projectPath": "C:\\Project_Maver\\Project_Maver\\Project_Maver\\Project_Maver.csproj",
-      "packagesPath": "C:\\Users\\moble\\.nuget\\packages\\",
-      "outputPath": "C:\\Project_Maver\\Project_Maver\\Project_Maver\\obj\\",
+      "projectPath": "C:\\workspace\\maver\\Project_Maver.csproj",
+      "packagesPath": "C:\\Users\\tqkf1\\.nuget\\packages\\",
+      "outputPath": "C:\\workspace\\maver\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\moble\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\tqkf1\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
