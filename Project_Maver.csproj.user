@@ -40,9 +40,6 @@
     <Compile Update="View\SearchEventForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="View\TestForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="View\Updatepw.cs">
       <SubType>Form</SubType>
     </Compile>

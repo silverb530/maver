@@ -19,6 +19,7 @@
 
   <ItemGroup>
     <None Remove="client_secrets.json" />
+    <None Remove="Fonts\BMJUA_ttf.ttf" />
   </ItemGroup>
 
   <ItemGroup>
@@ -30,6 +31,12 @@
 
   <ItemGroup>
     <Content Include="Common\client_secrets.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Fonts\BMJUA_ttf.ttf">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
   </ItemGroup>
